@@ -1,0 +1,2 @@
+FreeSimpleGUI
+streamlit>=1.37
